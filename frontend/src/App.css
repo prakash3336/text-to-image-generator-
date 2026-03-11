@@ -1,0 +1,24 @@
+/* 1️⃣ Google Fonts import must be first */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* 2️⃣ Tailwind reset / preflight */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 4️⃣ Custom global styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+* {
+  font-family: 'Outfit', sans-serif;
+}
+
+.placeholder-color{
+
+    color: #e0e0e0;
+    font-weight: 300;
+}
